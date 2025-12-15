@@ -30,6 +30,6 @@ public class Department {
 
     @OneToMany(mappedBy = "department", cascade = CascadeType.ALL, orphanRemoval = true)
     @JsonManagedReference
-    private List<Employee> employees = new ArrayList<>();
+    private  List<Employee> employees = new ArrayList<>();
 }
 
